@@ -1,0 +1,14 @@
+ClayAudit.Statement : Prop
+ClayAudit.matchesMathlib : ClayAudit.Statement ↔ RiemannHypothesis
+theorem ClayAudit.matchesMathlib : ClayAudit.Statement ↔ RiemannHypothesis :=
+{ mp := fun h s hz hn hp => h s hp hz fun n he => hn (Exists.intro n he),
+  mpr := fun h s hp hz hn =>
+    h s hz
+      (fun x =>
+        match x with
+        | Exists.intro n he => hn n he)
+      hp }
+'ClayAudit.Statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClayAudit.matchesMathlib' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unknown identifier `riemannHypothesis`

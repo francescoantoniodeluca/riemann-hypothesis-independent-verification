@@ -50,12 +50,28 @@ mkdir replay-input
 cd replay-input
 ln -s "$EXPORTS/challenge.ndjson" challenge.ndjson
 ln -s "$EXPORTS/solution.ndjson" solution.ndjson
-echo '145940c70aa4bacdc3a8d3f1f8bf61b5bd56359e136a81c4904231919306db68  challenge.ndjson' | sha256sum -c -
-echo '79410a343eb448b4d288cffb052d7fbd27723fd2aa87cc5040bdd737e7f8ecbe  solution.ndjson' | sha256sum -c -
+sha256sum -c "$KIT/evidence/exports.sha256"
 cp "$KIT/verification/comparator.json" comparator.json
 "$NANODA" "$KIT/verification/nanoda.json" < solution.ndjson
 export AUDIT_EXPORT_DIR="$PWD"
 (cd "$CMP" && lake env lean "$KIT/verification/CheckFile.lean")
 ```
 
-The expected outputs are in the two checker logs and the run log. A checksum verifies byte identity. A successful kernel replay checks the proof. Exact regeneration of the historical pair from the contents of this release alone is unavailable. The certificate is an unsigned record of the observed run.
+The expected outputs are in the two checker logs and the run log. A checksum verifies byte identity. A successful kernel replay checks the proof. The three historical audit modules are included under `verification/`. A fresh generation requires the pinned external proof corpus and build tools. Byte-identical regeneration has not been tested in this publication pass. The certificate is an unsigned record of the observed run.
+
+## Inspect the retained compiled statement
+
+With the historical compiled library and its pinned dependencies on LEAN_PATH, run the following with Lean 4.33.1. The final query succeeds when the lowercase theorem is unavailable and prints the expected diagnostic.
+
+```bash
+lean --stdin <<'LEAN'
+import ClayStatement
+#check ClayAudit.Statement
+#check ClayAudit.matchesMathlib
+#print ClayAudit.matchesMathlib
+#print axioms ClayAudit.Statement
+#print axioms RiemannHypothesis
+#print axioms ClayAudit.matchesMathlib
+#check_failure riemannHypothesis
+LEAN
+```
