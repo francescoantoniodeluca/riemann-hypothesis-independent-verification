@@ -1,5 +1,7 @@
 # Independent verification of the Riemann hypothesis in Lean
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24567444.svg)](https://doi.org/10.5281/zenodo.24567444)
+
 **Francesco Antonio De Luca**  
 Independent Researcher, Italy · Sole author of this independent verification
 
@@ -96,3 +98,9 @@ Use the full digests for comparisons. The certificate also pins Lean, Mathlib, L
 ## Authorship and AI assistance
 
 **Francesco Antonio De Luca — Independent Researcher, Italy** is the sole author of this independent verification. Alpöge describes Claude’s role in the original proof. OpenAI Codex assisted De Luca with evidence collection, inspection of source and logs, integrity checks and preparation of the English documentation. The kernel verdicts are attributable to the recorded checker executions. The scientific scope is formal verification of the stated target; peer review and institutional recognition are separate processes. [Attribution and licenses](ATTRIBUTION.md) · [Original announcement](https://alpo.ge/remark.pdf)
+
+## Cite this verification
+
+De Luca, F.A. (2026) “Independent Verification of the Alpöge–Claude Lean Proof of the Riemann Hypothesis”. Zenodo. Available at: [https://doi.org/10.5281/zenodo.24567444](https://doi.org/10.5281/zenodo.24567444).
+
+[Zenodo record](https://zenodo.org/records/24567444) · [Official BibTeX](https://zenodo.org/records/24567444/export/bibtex) · [Citation metadata](CITATION.cff)

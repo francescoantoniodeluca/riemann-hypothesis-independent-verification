@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: Please cite the archived verification report using the preferred citation below.
+title: Independent Verification of the Alpöge–Claude Lean Proof of the Riemann Hypothesis
+authors:
+- family-names: De Luca
+  given-names: Francesco Antonio
+  affiliation: Independent Researcher, Italy
+version: 1.0.0
+date-released: '2026-11-26'
+doi: 10.5281/zenodo.24567444
+repository-code: https://github.com/francescoantoniodeluca/riemann-hypothesis-independent-verification
+url: https://zenodo.org/records/24567444
+commit: a43e39865a1596ca6339371b7657eb9c07dafe7f
+preferred-citation:
+  type: report
+  authors:
+  - family-names: De Luca
+    given-names: Francesco Antonio
+    affiliation: Independent Researcher, Italy
+  title: Independent Verification of the Alpöge–Claude Lean Proof of the Riemann Hypothesis
+  year: 2026
+  month: 11
+  version: 1.0.0
+  doi: 10.5281/zenodo.24567444
+  url: https://doi.org/10.5281/zenodo.24567444
+  publisher:
+    name: Zenodo
