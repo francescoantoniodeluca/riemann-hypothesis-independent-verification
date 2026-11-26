@@ -1,0 +1,7 @@
+{
+  "challenge_module": "ClayChallenge",
+  "solution_module": "ClayBridge",
+  "theorem_names": ["clayRiemann"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}

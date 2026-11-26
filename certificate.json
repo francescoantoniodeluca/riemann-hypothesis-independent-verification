@@ -1,0 +1,49 @@
+{
+  "format": "Independent verification record, version 1",
+  "verification_author": "Francesco Antonio De Luca",
+  "affiliation": "Independent Researcher, Italy",
+  "original_release": "Levent Alpöge with Claude, 20 November 2026",
+  "upstream_declaration": "riemannHypothesis",
+  "historical_checked_declaration": "clayRiemann",
+  "source_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "source_bytes": 239275554,
+  "source_hash_basis": "Archive checked during the recorded run",
+  "launcher_reference_commit": "ecd09ff9b4aaf6c08f2b5ef17dc49ca9648a77de",
+  "launcher_reference_lean_tree": "e517b335d21898fd2506ad538a1e1775c0aaa4e4",
+  "compiled_Main_olean_sha256": "9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad",
+  "compiled_Main_olean_bytes": 7872,
+  "compiled_hash_basis": "Rehashed from the retained module during release preparation",
+  "lean": "4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "lake": "5.0.0-src+819816b",
+  "tool_commits": {
+    "Comparator": "3927ad383f208ae977c340a91c48ac9b497d2097",
+    "lean4export": "15f6055e299ad5b89345e533cc2192f4cc00f659",
+    "Nanoda": "0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929",
+    "Landrun": "ec104f6edc1e14d7fec6d31146f1ec6f9c192c5a",
+    "Mathlib": "0df444a360eaa60ab8c11dca51a86af692955474"
+  },
+  "exports": {
+    "challenge.ndjson": {
+      "sha256": "145940c70aa4bacdc3a8d3f1f8bf61b5bd56359e136a81c4904231919306db68",
+      "bytes": 347315631
+    },
+    "solution.ndjson": {
+      "sha256": "79410a343eb448b4d288cffb052d7fbd27723fd2aa87cc5040bdd737e7f8ecbe",
+      "bytes": 61569137843
+    }
+  },
+  "export_hash_basis": "Recorded by sha256sum during the resumed run. Sizes checked during release preparation.",
+  "original_launcher_exit": 1,
+  "resumed_launcher_exit": 0,
+  "nanoda_exit": 0,
+  "comparison_and_default_kernel_exit": 0,
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "nanoda_wall_time": "4:41:54",
+  "comparison_and_replay_wall_time": "42:03:06",
+  "completion_utc": "2026-11-25T04:05:26Z"
+}
